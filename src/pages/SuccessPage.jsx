@@ -2,7 +2,7 @@ import React from "react";
 import { useNavigate, useLocation } from "react-router-dom";
 import { Check } from "lucide-react";
 import { CardDisplay } from "../components/CardDisplay";
-import { Button } from "../components/ui/Button";
+import { Button } from "../components/ui/button";
 
 export const SuccessPage = () => {
   const navigate = useNavigate();
