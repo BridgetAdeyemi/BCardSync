@@ -1,12 +1,35 @@
-# React + Vite
+# BCardSync 💳
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+BCardSync is an interactive credit card form with real-time validation, responsive design, and dynamic card preview. Features comprehensive error handling and smooth state transitions.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Real-time Card Preview**: Fill in the form and see the card details update in real-time
+- **Comprehensive Validation**: Receive error messages when the form is submitted if:
+  - Any input field is empty
+  - The card number, expiry date, or CVC fields are in the wrong format
+- **Responsive Design**: View the optimal layout depending on device screen size
+- **Dynamic Updates**: Update the details on the card as the user fills in the fields
+- **Form Validation**: Validate the form fields when the form is submitted
+- **Success State**: If there are no errors, display the completed state
+- **Form Reset**: Reset the form when the user clicks "Continue" on the completed state
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript and enable type-aware lint rules. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- React 18
+- React Router DOM
+- React Hook Form
+- Yup validation
+- Tailwind CSS
+- Lucide React (icons)
+
+## 🚀 Key Highlights
+
+- Modern gradient UI design
+- Smooth page transitions
+- Cross-device compatibility
+- Real-time form feedback
+- Professional form validation patterns
+
+
